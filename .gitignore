@@ -1,0 +1,33 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Dependencies
+**/node_modules/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# .NET
+*.user
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+*.coverage
+TestResults/
+.vs/
+
+# Frontend
+dist/
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
